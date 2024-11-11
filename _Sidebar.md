@@ -10,4 +10,4 @@
 * [Migration Guide](https://github.com/xhu96/Hystrix/wiki/Migration-Guide)
 * [FAQ : General](https://github.com/xhu96/Hystrix/wiki/FAQ%20:%20General)
 * [FAQ : Operational](https://github.com/xhu96/Hystrix/wiki/FAQ%20:%20Operational)
-* [TEST : A CASOOO] (https://github.com/xhu96/Hystrix/wiki/TEST-A-CASO)
+* [TEST : A CASOOO](https://github.com/xhu96/Hystrix/wiki/TEST-A-CASO)
