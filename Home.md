@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 [[images/hystrix-logo-tagline-640.png]]
 
 1. <a href="#what">What Is Hystrix?</a>
@@ -105,3 +106,6 @@ When you use Hystrix to wrap each underlying dependency, the architecture as sho
 [[images/soa-4-isolation-640.png]]
 
 Learn more about [[How It Works]] and [[How To Use]].
+=======
+Welcome to the Hystrix wiki!
+>>>>>>> 0db210ea2f6908f26846386d7679517ef1b69990
